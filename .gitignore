@@ -1,0 +1,54 @@
+# Mac
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# never commit data or results
+*.csv
+*.tsv
+*.txt
+*.bed
+*.bim
+*.fam
+*.vcf
+*.vcf.gz
+*.bgen
+*.sample
+*.ma
+*.ped
+*.map
+*.ld
+*.sumstats
+*.sumstats.gz
+*.regenie
+*.prune.in
+*.prune.out
+*.evecout
+*.evalout
+*.snp
+*.ind
+*.geno
+*.hsq
+*.grm.*
+*.phen
+*.covar
+*.qcovar
+
+# plots and logs
+*.log
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# whitelisted text files to keep
+!README.md
+!LICENSE
+!sessionInfo.txt
+!renv.lock
+!3_heritability_GCTA/2_multi_grm.txt
+!1_GWAS/3_parfile_LungFunc_WB.txt

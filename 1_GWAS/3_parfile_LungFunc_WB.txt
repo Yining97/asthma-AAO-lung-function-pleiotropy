@@ -1,0 +1,12 @@
+genotypename: pruned_LungFunc_WB.bed
+snpname: pruned_LungFunc_WB.bim
+indivname: pruned_LungFunc_WB.fam
+outputformat: EIGENSTRAT
+genotypeoutname: pca_LungFunc_WB.geno
+snpoutname: pca_LungFunc_WB.snp
+indivoutname: pca_LungFunc_WB.ind
+evecoutname: pca_LungFunc_WB.evecout
+evaloutname: pca_LungFunc_WB.evalout
+qtmode: YES
+numoutevec: 20
+fastmode: YES
